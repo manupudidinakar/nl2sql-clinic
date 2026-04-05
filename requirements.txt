@@ -1,0 +1,19 @@
+# NL2SQL Clinic Assistant — Dependencies
+# LLM Provider: Groq (free tier) — change to [gemini,sqlite] if using Google Gemini
+
+# Core Vanna 2.0 with Groq/OpenAI-compatible + SQLite support
+vanna[sqlite]>=2.0.0
+
+# Groq SDK (OpenAI-compatible, used as LLM provider)
+groq
+
+# FastAPI + ASGI server
+fastapi
+uvicorn[standard]
+
+# Data & visualisation
+plotly
+pandas
+
+# Utilities
+python-dotenv
